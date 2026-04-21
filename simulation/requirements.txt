@@ -1,0 +1,2 @@
+# Optional: install when connecting to CoppeliaSim 4.x (ZMQ Remote API)
+coppeliasim-zmq-remote-api-client>=0.1.0
